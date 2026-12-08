@@ -8,6 +8,8 @@ If you would like to propose an enhancement, fix or change to the Data Standards
 
 If you would like to request clarification or ask a question you can search the [CDR Support Portal](https://cdr-support.zendesk.com/hc/en-us) for existing guidance or raise a query if you're unable to find an answer.
 
+If you experience any difficulties contributing through GitHub, you can alternatively submit your feedback to the DSB at [https://dsb.gov.au/contact](https://dsb.gov.au/contact).
+
 ## Rules of engagement for this repository
 
 We ask that all contributors to the Consumer Data Standards repositories comply with the [GitHub Community Forum Code of Conduct](https://help.github.com/articles/github-community-forum-code-of-conduct/) and DSB’s [Community Guidelines](https://cdr-support.zendesk.com/hc/en-us/articles/10222408124047-Consultation-meeting-information-and-community-guidelines).
